@@ -1,6 +1,10 @@
  
 # E-commerce Sales & Customer Intelligence | SQL
 
+## Executive Dashboard
+
+![E-commerce Analytics Dashboard](retail_dashboard.png)
+
 ## Project Overview
 
 An end-to-end e-commerce analytics project using SQL to transform 541,909 transaction records into actionable business insights.
